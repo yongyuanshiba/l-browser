@@ -35,3 +35,4 @@ jobs:
           name: l-browser-release-apk
           path: app/build/outputs/apk/nightly/*.apk
           if-no-files-found: error
+          retention-days: 30
